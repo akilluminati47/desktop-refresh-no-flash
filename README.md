@@ -2,6 +2,8 @@
 
 Windhawk mod. Turns the desktop's refresh into a crossfade, so the icons never blink out or flash white.
 
+![F5 on the desktop without the mod, then with it (half speed)](demo.gif)
+
 **Requires Windows 11 version 24H2 or later.** The mod relies on the newer desktop layout, where the icons are drawn on a transparent layer of their own. On older versions it does nothing.
 
 When you press F5 on the desktop or pick Refresh from its menu, Explorer clears the icon list and fills it again, and for a few frames the icons disappear or the desktop flashes white. Explorer also reloads the icons' images by itself now and then (a few seconds after you sign in, or when a program changes file associations) and briefly shows them half-loaded. This mod keeps the icons you are looking at on screen as a snapshot while Explorer works out of sight, then fades the snapshot into the new icons.
